@@ -3,6 +3,10 @@ terraform {
     ns = {
       source = "nullstone-io/ns"
     }
+    google-beta = {
+      source  = "hashicorp/google-beta"
+      version = ">= 7.35.0"
+    }
   }
 }
 

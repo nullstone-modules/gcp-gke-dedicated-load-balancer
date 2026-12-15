@@ -12,6 +12,9 @@ The subdomain address is automatically connected to the created load balancer.
 
 When `enable_https` is set, the load balancer enforces TLS 1.2+ (GCP SSL policy profile `RESTRICTED`); clients on TLS 1.0/1.1 are rejected.
 
+Post-quantum key exchange follows Google Cloud's default, which has been on since October 2026.
+Use `var.post_quantum_key_exchange` to set it explicitly (`ENABLED`) or to turn it off until October 2027 (`DEFERRED`).
+
 ## Backend/Routes
 
 This module creates a simple route configuration to forward all traffic from the load balancer to the Kubernetes Service that is created by the application module.
