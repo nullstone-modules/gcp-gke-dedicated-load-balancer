@@ -3,6 +3,10 @@ terraform {
     ns = {
       source = "nullstone-io/ns"
     }
+    google = {
+      source  = "hashicorp/google"
+      version = ">= 7.35.0"
+    }
   }
 }
 

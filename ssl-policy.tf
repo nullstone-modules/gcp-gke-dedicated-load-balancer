@@ -2,9 +2,10 @@
 resource "google_compute_ssl_policy" "this" {
   count = var.enable_https ? 1 : 0
 
-  name            = local.resource_name
-  min_tls_version = "TLS_1_2"
-  profile         = "RESTRICTED"
+  name                      = local.resource_name
+  min_tls_version           = "TLS_1_2"
+  profile                   = "RESTRICTED"
+  post_quantum_key_exchange = "ENABLED"
 }
 
 resource "kubernetes_manifest" "gateway_policy" {
