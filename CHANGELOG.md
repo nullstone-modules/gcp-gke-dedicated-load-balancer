@@ -1,5 +1,5 @@
 # 0.3.0 (Dec 15, 2026)
-* Added `var.post_quantum_key_exchange` to control post-quantum key exchange on the HTTPS Gateway. Not set by default, which keeps Google Cloud's default.
+* Enabled post-quantum key exchange on the HTTPS Gateway. Existing SSL policies are updated in place on the next apply.
 * **Requires `gcp-gke-service` 0.14.1 or later.** This module now needs the `google` provider `>= 7.35.0`, which the app module locks.
 
 # 0.2.2 (Sep 04, 2026)
